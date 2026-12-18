@@ -1,0 +1,288 @@
+.app-shell {
+  width: min(100% - 40px, 860px);
+  margin: 0 auto;
+  padding: 28px 0 64px;
+}
+
+.app-header,
+.section-heading,
+.note-footer,
+.editor-heading,
+.editor-footer,
+.note-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-header {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e8e7e1;
+}
+
+.wordmark {
+  color: #302f2a;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+  text-decoration: none;
+}
+
+.wordmark span {
+  color: #bd7958;
+}
+
+.notes-section {
+  padding-top: 54px;
+}
+
+.section-heading {
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #8b8b80;
+  font-size: 12px;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+h1 span {
+  margin-left: 8px;
+  color: #99988e;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+.search-field input,
+.editor-label input,
+.editor-label textarea {
+  width: 100%;
+  border: 1px solid #e4e3dc;
+  border-radius: 8px;
+  background: #fffefa;
+  color: #302f2a;
+  font: inherit;
+}
+
+.search-field input {
+  width: 220px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.button {
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.button-primary {
+  background: #a95f40;
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #8e4d34;
+}
+
+.button-secondary {
+  margin-top: 8px;
+  background: #e8eddf;
+  color: #42533b;
+}
+
+.notes-list {
+  display: grid;
+  gap: 12px;
+}
+
+.note-card {
+  min-width: 0;
+  padding: 18px 20px 14px;
+  border: 1px solid #e8e7e1;
+  border-radius: 10px;
+  background: #fffefa;
+}
+
+.note-content {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.note-content h2 {
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.note-content p {
+  margin-bottom: 0;
+  color: #626258;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.note-footer {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #efeee9;
+  color: #929188;
+  font-size: 11px;
+}
+
+.note-actions {
+  gap: 14px;
+}
+
+.text-button {
+  border: 0;
+  padding: 4px 0;
+  background: transparent;
+  color: #77766d;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.text-button:hover {
+  color: #302f2a;
+}
+
+.text-button-danger:hover {
+  color: #a24f44;
+}
+
+.empty-state {
+  padding: 64px 20px;
+  border: 1px dashed #dcdad1;
+  border-radius: 10px;
+  color: #77766d;
+  text-align: center;
+}
+
+.empty-state h2 {
+  margin-bottom: 8px;
+  color: #302f2a;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.empty-state p {
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.editor-backdrop {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(35 35 31 / 35%);
+}
+
+.editor-panel {
+  display: grid;
+  gap: 18px;
+  width: min(100%, 560px);
+  max-height: calc(100vh - 40px);
+  overflow: auto;
+  padding: 22px;
+  border-radius: 12px;
+  background: #fffefa;
+  box-shadow: 0 18px 60px rgb(35 35 31 / 18%);
+}
+
+.editor-heading {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #efeee9;
+}
+
+.editor-heading h2 {
+  margin: 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.editor-label {
+  display: grid;
+  gap: 7px;
+  color: #77766d;
+  font-size: 12px;
+}
+
+.editor-label input,
+.editor-label textarea {
+  padding: 11px 12px;
+  font-size: 14px;
+}
+
+.editor-label textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.editor-footer {
+  color: #929188;
+  font-size: 11px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 600px) {
+  .app-shell {
+    width: min(100% - 28px, 860px);
+    padding-top: 18px;
+  }
+
+  .notes-section {
+    padding-top: 36px;
+  }
+
+  .section-heading {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .search-field input {
+    width: 100%;
+  }
+}

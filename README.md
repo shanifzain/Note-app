@@ -1,25 +1,27 @@
 # Daybook
 
-Daybook is a responsive note-taking web app for capturing thoughts, ideas, lists, and reminders in one focused workspace.
+Daybook is a minimal, responsive note-taking app for capturing thoughts, ideas, and reminders in one focused workspace.
 
 ## Features
 
-- Create, edit, pin, archive, and delete notes
-- Search notes and filter them by tag
-- Sort notes by last update, title, or color
-- Switch between grid and list layouts
-- Assign note colors and comma-separated tags
-- Select and delete multiple notes
+- Create, edit, and delete notes
+- Search notes by title or content
 - Save notes automatically in browser local storage
-- Use keyboard shortcuts for quick actions
-- Responsive navigation and layout for mobile and desktop
+- Responsive layout for mobile and desktop
+
+## Project Structure
+
+- `src/App.jsx` — note state, search, and app layout
+- `src/components/NoteCard.jsx` — individual note display and actions
+- `src/components/NoteEditor.jsx` — create and edit form
+- `src/data/notes.js` — starter notes and local storage loading
+- `src/App.css` — app and component styles
 
 ## Tech Stack
 
 - React 19
 - Vite 8
 - Tailwind CSS 4
-- Lucide React
 - ESLint
 
 ## Getting Started
@@ -51,14 +53,6 @@ Open the local URL printed by Vite, normally `http://localhost:5173`.
 | `npm run build` | Create a production build in `dist/` |
 | `npm run lint` | Run ESLint |
 | `npm run preview` | Preview the production build locally |
-
-## Keyboard Shortcuts
-
-| Shortcut | Action |
-| --- | --- |
-| `N` | Create a new note |
-| `Ctrl+K` or `Cmd+K` | Focus search |
-| `Esc` | Close the editor or delete confirmation |
 
 ## Data Storage
 

@@ -26,7 +26,7 @@ button { cursor: pointer; }
 .font-serif { font-family: "DM Serif Display", Georgia, serif; }
 :focus-visible { outline: 2px solid #c77956; outline-offset: 2px; }
 
-.note-card { animation: rise-in 360ms both; }
+cd.note-card { animation: rise-in 360ms both; }
 @keyframes rise-in {
   from { opacity: 0; transform: translateY(9px); }
   to { opacity: 1; transform: translateY(0); }
